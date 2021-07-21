@@ -1,6 +1,6 @@
 Welcome to the Project 1 by Synergy Gearheads wiki!
 
-## [Project 1 Requirements](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/Project-1-Requirements)
+### [Project 1 Requirements](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/Project-1-Requirements)
 
 ## **Sprint Planning**
 #### - [Week 1 Sprint Planning](???)
