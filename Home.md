@@ -4,3 +4,6 @@ Welcome to the Project 1 by Synergy Gearheads wiki!
 
 ## **Sprint Planning**
 #### - [Week 1 Sprint Planning](???)
+
+## **Heroku**
+#### [Heroku Slides](https://docs.google.com/presentation/d/1M5mWY5-4f5HHOwdyESPaNAkTEaXfZdVadSI8bhRQUFE/edit?usp=sharing)
