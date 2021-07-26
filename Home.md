@@ -1,7 +1,7 @@
 Welcome to the Project 1 by Synergy Gearheads wiki!
 
 ### [Project 1 Requirements](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/Project-1-Requirements)
-#### ![Created Schema](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/blob/main/images/Updated%20Schema%20Design.png)
+#### [https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/Schema](Schema)
 
 ## **Week 1**
 #### - [Week 1 Sprint Planning](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/Week-1-Sprint-Planning)
