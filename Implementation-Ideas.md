@@ -1,0 +1,2 @@
+## Creating a Receipt for the Customer, creating a Purchase Order for the Supplier, and then a page for credit card information to be entered by the customer.
+![](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/blob/main/images/Forms%20and%20apex%20triggers%20with%20visualforce.PNG)
