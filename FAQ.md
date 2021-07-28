@@ -30,3 +30,4 @@
 #### 8. Click "Merge Pull Request"
 #### 9. If you want to you can delete your branch or you can leave it
 #### 10. Close the Pull Request
+#### 11. On Visual Studio Code git pull on that branch to update it. If you have any changes you want to push to the org make sure they are committed first. If you don't need to commit any changes then just pull.
