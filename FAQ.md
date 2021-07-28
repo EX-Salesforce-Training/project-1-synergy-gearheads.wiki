@@ -18,3 +18,15 @@
 #### 2. Towards the bottom of the drop-down menu it should say SFDX: Deploy Source to Org
 #### 3. You should be done.
 
+## Pull Changes from Main to your Branch
+#### 1. Click "Pull Request" on the Repo tabs
+#### 2. Click "New Pull Request"
+#### 3. The "base: BRANCHNAME" is the branch you want to change and "compare: BRANCHNAME" is the branch you want the changes to come from.
+#### 4. Ensure the changes displayed are what you want, then click "Create Pull Request"
+#### 5. Enter information regarding the change. No matter how small it is, you want to be as detailed with the changes in order to showcase changes.
+#### 6. Click "Create Pull Request"
+#### 7. Make sure there are no conflicts with the base branch
+#### * If there are conflicts make sure that you don't override anything that would be a problem. If the commits would create a problem with your personal files don't override it. 
+#### 8. Click "Merge Pull Request"
+#### 9. If you want to you can delete your branch or you can leave it
+#### 10. Close the Pull Request
