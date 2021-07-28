@@ -12,6 +12,9 @@
 #### - Products
 #### - Pricebooks
 #### 
+### **Data Visualization**
+#### - Actionable reports and dashboards relating to the business you have chosen to model
+#### 
 ### **Stylizing Webpages**
 #### - Utilizing CSS and leveraging SLDS with consistent styling for HTML and Visualforce elements
 #### - Have entire org on our repo and follow good branching procedures
