@@ -5,6 +5,7 @@ Welcome to the Project 1 by Synergy Gearheads wiki!
 #### [Implementation Ideas - Visualized](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/Implementation-Ideas)
 #### [Visual Studio FAQ](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/Visual-Studio-FAQ)
 #### [QA for Harvey](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/QA-for-Harvey)
+#### [Project 1 Slides](https://docs.google.com/presentation/d/1EaNeIaxb2HCsD_b7_9npZiK68p9cqp1eW4VcY91lJa0/edit?usp=sharing)
 ####
 ## **Week 1**
 #### - [Week 1 Sprint Planning](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/Week-1-Sprint-Planning)
