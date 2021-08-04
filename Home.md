@@ -21,6 +21,7 @@ Welcome to the Project 1 by Synergy Gearheads wiki!
 #### - [7/30/21 Standup](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/7-30-21-Standup)
 #### - [8/2/21 Standup](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/8-2-21-Standup)
 #### - [8/3/21 Standup](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/8-3-21-Standup)
+#### - [Week 2 Retrospective](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/Week-2-Retrospective)
 ## **Heroku**
 ### [Presentation Requirements](https://github.com/EX-Salesforce-Training/project-1-synergy-gearheads/wiki/Heroku-Requirements)
 #### [Heroku Slides](https://docs.google.com/presentation/d/1M5mWY5-4f5HHOwdyESPaNAkTEaXfZdVadSI8bhRQUFE/edit?usp=sharing)
